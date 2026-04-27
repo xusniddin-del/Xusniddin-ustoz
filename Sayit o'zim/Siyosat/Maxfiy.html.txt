@@ -1,0 +1,41 @@
+Maxfiylik siyosati
+Biz – Idrok Ai, zamonaviy texnologiyalar, sun’iy intellekt va IT yo’nalishlarida sifatli ta’lim hamda onlayn kurslarni taqdim etuvchi o’quv platformasimiz. Xizmatlarimizni taklif etishda asosiy veb-saytimiz va unga tegishli barcha subdomenlardan foydalanamiz.
+
+Ushbu Maxfiylik siyosati bizning barcha onlayn kurslarimiz va raqamli xizmatlarimizga taalluqlidir.
+
+1. Shaxsiy ma’lumotlar
+Biz o’quvchilarning shaxsiy ma’lumotlarini ular saytimizda ro’yxatdan o’tganlarida, kurslarga yozilganlarida yoki boshqa resurslarimizdan foydalanganlarida to’plashimiz mumkin. Shaxsiy ma’lumotlar (ism, telefon raqami va hokazo) faqat foydalanuvchi ixtiyoriy ravishda taqdim etgan taqdirdagina yig’iladi.
+
+2. Texnik va qo’shimcha ma’lumotlar
+Foydalanuvchi tajribasini yaxshilash maqsadida tizim ba’zi ma’lumotlarni avtomatik ravishda qayd etishi mumkin. Bularga quyidagilar kiradi:
+
+IP manzil va geolokatsiya;
+
+Qurilma turi va operatsion tizim;
+
+Brauzer turi va identifikatsiya raqamlari;
+
+Saytda amalga oshirilgan tranzaksiyalar vaqti.
+
+3. Ma’lumotlardan foydalanish maqsadlari
+Idrok Ai yig’ilgan ma’lumotlardan quyidagi yo’nalishlarda foydalanadi:
+
+Mijozlarni qo’llab-quvvatlash: Sizning so’rovlaringizga tezkor va sifatli javob berish uchun.
+
+Xabarnomalar yuborish: Kurslar, yangiliklar va maxsus takliflar haqida SMS yoki tizimli xabarlar yuborish uchun.
+
+Remarketing: Google Analytics, Facebook Pixel va boshqa xizmatlar yordamida sizga qiziqarli bo’lgan kurslarni qayta tavsiya qilish uchun.
+
+4. Ma’lumotlar xavfsizligi va uchinchi tomon
+Biz foydalanuvchilarning shaxsiy ma’lumotlarini hech qachon uchinchi tomonlarga sotmaymiz va ulashmaymiz. Barcha ma’lumotlar himoyalangan va ularga faqatgina mas’ul administratorlar ruxsat etilgan tartibda kirishi mumkin.
+
+5. Ma’lumotlarni o’chirish
+Agar siz tizimdagi shaxsiy ma’lumotlaringizni o’chirishni yoki o’zgartirishni xohlasangiz, istalgan vaqtda bizning rasmiy aloqa xizmatimiz yoki info@idrok.uz (yoki o’zingizning e-mailingiz) orqali murojaat qilishingiz mumkin.
+
+6. Siyosatga o’zgartirish kiritish
+Idrok Ai ushbu maxfiylik siyosatiga istalgan vaqtda o’zgartirish kiritish huquqini saqlab qoladi. Muhim o’zgarishlar haqida foydalanuvchilarga sayt orqali yoki xabarnoma yordamida ma’lum qilinadi.
+
+7. Rozilik
+Saytimizdan foydalanishni boshlashingiz yoki ro’yxatdan o’tishingiz bilan siz ushbu Maxfiylik siyosati shartlariga to’liq rozilik bildirgan hisoblanasiz.
+
+Oxirgi yangilanish: 2026.04.08
